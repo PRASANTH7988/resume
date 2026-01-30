@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prasanth S - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        
+        .container {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 20px auto;
+            background-color: #fff;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        @page {
+            size: A4;
+            margin: 0;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            padding: 25px 30px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2em;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        header p {
+            font-size: 1em;
+            margin: 5px 0;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+            font-size: 0.9em;
+        }
+        
+        .contact-info a {
+            color: #fff;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+        
+        .contact-info a:hover {
+            opacity: 0.8;
+        }
+        
+        .content {
+            padding: 25px 30px;
+        }
+        
+        section {
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+        }
+        
+        section h2 {
+            color: #667eea;
+            font-size: 1.4em;
+            margin-bottom: 10px;
+            padding-bottom: 6px;
+            border-bottom: 3px solid #667eea;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .section-content {
+            margin-left: 15px;
+        }
+        
+        .job, .education-item, .project {
+            margin-bottom: 15px;
+            page-break-inside: avoid;
+        }
+        
+        .job h3, .education-item h3, .project h3 {
+            color: #444;
+            font-size: 1.1em;
+            margin-bottom: 4px;
+        }
+        
+        .job-title, .degree {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 4px;
+            font-size: 0.95em;
+        }
+        
+        .date {
+            color: #888;
+            font-size: 0.85em;
+            margin-bottom: 8px;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-top: 8px;
+        }
+        
+        ul li {
+            margin-bottom: 6px;
+            line-height: 1.5;
+            font-size: 0.95em;
+        }
+        
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        
+        .skill-tag {
+            background-color: #667eea;
+            color: #fff;
+            padding: 6px 12px;
+            border-radius: 15px;
+            font-size: 0.85em;
+        }
+        
+        .summary {
+            font-size: 0.95em;
+            line-height: 1.6;
+            color: #555;
+            text-align: justify;
+        }
+        
+        @media print {
+            body {
+                background-color: #fff;
+            }
+            
+            .container {
+                box-shadow: none;
+                margin: 0;
+                width: 210mm;
+                min-height: 297mm;
+            }
+            
+            header {
+                background: #667eea;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            
+            .skill-tag {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            
+            section {
+                page-break-inside: avoid;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Prasanth S</h1>
+            <p>AI & Data Science Student</p>
+            <div class="contact-info">
+                <span>📧 <a href="mailto:prasanth7988@gmail.com">prasanth7988@gmail.com</a></span>
+                <span>📱 <a href="tel:+919345327988">9345327988</a></span>
+                <span>📍 Sankari West, Namakkal, Tamil Nadu</span>
+                <span>🔗 <a href="https://www.linkedin.com/in/prasanth-s-190387290/" target="_blank">LinkedIn</a></span>
+                <span>💻 <a href="https://github.com/PRASANTH7988" target="_blank">GitHub</a></span>
+            </div>
+        </header>
+        
+        <div class="content">
+            <section>
+                <h2>Career Objective</h2>
+                <div class="section-content">
+                    <p class="summary">
+                        To leverage my expertise in Artificial Intelligence and Data Science to develop innovative solutions, harnessing machine learning and data analytics to drive impactful business decisions and technological advancements. I aim to contribute to cutting-edge projects, while continuously expanding my skills in AI and DS to solve complex real-world challenges.
+                    </p>
+                </div>
+            </section>
+            
+            <section>
+                <h2>Skills</h2>
+                <div class="section-content">
+                    <h3 style="color: #666; font-size: 1.1em; margin-bottom: 10px; margin-left: 20px;">Technical Skills</h3>
+                    <div class="skills">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Java (Intermediate)</span>
+                        <span class="skill-tag">C Language</span>
+                        <span class="skill-tag">C++</span>
+                    </div>
+                    <h3 style="color: #666; font-size: 1.1em; margin: 20px 0 10px 20px;">Soft Skills</h3>
+                    <div class="skills">
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Effective Communication</span>
+                        <span class="skill-tag">Critical Thinking</span>
+                    </div>
+                </div>
+            </section>
+            
+            <section>
+                <h2>Education</h2>
+                <div class="section-content">
+                    <div class="education-item">
+                        <h3>M. Kumarasamy College of Engineering</h3>
+                        <div class="degree">B.Tech (Artificial Intelligence and Data Science)</div>
+                        <div class="date">2023 - 2027</div>
+                        <ul>
+                            <li>CGPA: 6.926</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="education-item">
+                        <h3>KRP Matric Hr Sec School</h3>
+                        <div class="degree">Higher Secondary Certificate</div>
+                        <div class="date">2023</div>
+                        <ul>
+                            <li>Percentage: 67%</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="education-item">
+                        <h3>KRP Matric Hr Sec School</h3>
+                        <div class="degree">Secondary School Leaving Certificate</div>
+                        <div class="date">2021</div>
+                    </div>
+                </div>
+            </section>
+            
+            <section>
+                <h2>Area of Interest</h2>
+                <div class="section-content">
+                    <ul>
+                        <li>Software Development</li>
+                    </ul>
+                </div>
+            </section>
+            
+            <section>
+                <h2>Projects</h2>
+                <div class="section-content">
+                    <div class="project">
+                        <h3>Smart Queue Management System</h3>
+                        <div class="date">Duration: 6 Months | Team Size: 4 Members</div>
+                        <ul>
+                            <li><strong>Role:</strong> Developer</li>
+                            <li><strong>Description:</strong> A mobile tracking system in Java enables real-time location tracking using GPS coordinates, providing accurate data for route optimization and user monitoring</li>
+                            <li><strong>Technologies:</strong> Java, GPS Integration, Mobile Development</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            
+            <section>
+                <h2>Certifications</h2>
+                <div class="section-content">
+                    <ul>
+                        <li>Ethical AI - Infosys Springboard</li>
+                        <li>Python for Data Science - IBM Cognitive Class</li>
+                        <li>Cloud Infrastructure 2024 - Oracle Certified Foundations Associate</li>
+                    </ul>
+                </div>
+            </section>
+            
+            <section>
+                <h2>Extracurricular Activities</h2>
+                <div class="section-content">
+                    <ul>
+                        <li><strong>HACK IT'ON 2025</strong> – Participated in 24hrs Hackathon organized by KPR College of Engineering</li>
+                        <li><strong>GENCRAFT 2K24</strong> – Participated in Paper Presentation organized by M. Kumarasamy College of Engineering</li>
+                        <li><strong>KRIYA 2024</strong> – Participated in Tech Quiz organized by PSG College of Technology</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+</html>
